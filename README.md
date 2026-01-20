@@ -1,7 +1,9 @@
-<<<<<<< HEAD
 # Projet Harmonia
 
-Harmonia est une plateforme de gestion du stress et de bien-être qui aide les utilisateurs à évaluer leur niveau de stress et à recevoir des recommandations personnalisées.
+Harmonia – AI-powered wellness platform by Yasser
+
+Harmonia est une plateforme de gestion du stress et de bien-être qui aide les utilisateurs
+à évaluer leur niveau de stress et à recevoir des recommandations personnalisées.
 
 ## Structure du projet
 
@@ -12,45 +14,31 @@ Le projet est divisé en deux parties principales :
 
 ## Fonctionnalités principales
 
-- **Authentification** : Inscription et connexion des utilisateurs
-- **Tests de stress** : Évaluation du niveau de stress des utilisateurs
-- **Recommandations** : Conseils personnalisés basés sur les résultats des tests
-- **Contact** : Formulaire pour contacter l'équipe de support
+- Authentification (inscription / connexion)
+- Tests de stress
+- Recommandations personnalisées
+- Formulaire de contact
 
 ## Prérequis
 
-- Java 17
-- Maven
-- MySQL
-- Navigateur web moderne
+- Java 17  
+- Maven  
+- MySQL  
+- Navigateur web moderne  
 
 ## Installation et démarrage
 
 ### Backend
-
 1. Naviguez vers le dossier `harmonia-backend`
 2. Exécutez `mvn spring-boot:run`
-3. Le backend sera accessible à l'adresse http://localhost:8080
+3. Backend accessible sur : http://localhost:8080
 
 ### Frontend
+1. Ouvrez `harmonia-frontend/html/index.html`
+2. L’interface se connecte automatiquement au backend
 
-1. Ouvrez le fichier `harmonia-frontend/html/index.html` dans votre navigateur
-2. L'interface utilisateur se connectera automatiquement au backend
-
-## Documentation
-
-Pour plus d'informations sur chaque partie du projet, consultez les README.md spécifiques :
-
-- [Documentation du backend](harmonia-backend/README.md)
-- [Documentation du frontend](harmonia-frontend/README.md)
-
-## Auteurs
-
-- Équipe Harmonia
+## Auteur
+Yasser Raddawi
 
 ## Licence
-
-Ce projet est sous licence [MIT](LICENSE). 
-=======
-# HARMONIA
->>>>>>> 405039fac9a785c9cecde805909ab4c55fbb29b2
+MIT
