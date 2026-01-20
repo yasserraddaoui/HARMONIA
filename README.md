@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Projet Harmonia
 
 Harmonia est une plateforme de gestion du stress et de bien-être qui aide les utilisateurs à évaluer leur niveau de stress et à recevoir des recommandations personnalisées.
@@ -50,3 +51,6 @@ Pour plus d'informations sur chaque partie du projet, consultez les README.md sp
 ## Licence
 
 Ce projet est sous licence [MIT](LICENSE). 
+=======
+# HARMONIA
+>>>>>>> 405039fac9a785c9cecde805909ab4c55fbb29b2
