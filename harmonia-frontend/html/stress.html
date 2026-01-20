@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestion du Stress - Harmonia</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Harmonia</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="inscription.html">Inscription</a></li>
+                    <li class="nav-item"><a class="nav-link" href="Login.html">Login</a></li>
+                    <li class="nav-item"><a class="nav-link" href="sante.html">Santé</a></li>
+                    <li class="nav-item"><a class="nav-link" href="fitness.html">Fitness</a></li>
+                    <li class="nav-item"><a class="nav-link" href="nutrition.html">Nutrition</a></li>
+                    <li class="nav-item"><a class="nav-link" href="stress.html">Gestion du Stress</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Content -->
+    <section class="container py-5">
+        <h2 class="text-center mb-4">Testez votre niveau de stress</h2>
+        <p class="text-center">Répondez aux questions et découvrez des conseils adaptés.</p>
+        <form id="stress-quiz" class="mb-4">
+            <div class="mb-3">
+                <label>1. Vous sentez-vous souvent dépassé(e) par les événements ?</label>
+                <select class="form-select" name="q1">
+                    <option value="1">Rarement</option>
+                    <option value="2">Parfois</option>
+                    <option value="3">Souvent</option>
+                </select>
+            </div>
+            <div class="mb-3">
+                <label>2. Avez-vous du mal à dormir à cause du stress ?</label>
+                <select class="form-select" name="q2">
+                    <option value="1">Non</option>
+                    <option value="2">Parfois</option>
+                    <option value="3">Oui</option>
+                </select>
+            </div>
+            <button type="button" class="btn btn-custom" onclick="calculateStress()">Voir les résultats</button>
+        </form>
+        <div id="result" class="alert d-none"></div>
+    </section>
+
+    <script>
+        function calculateStress() {
+            const form = document.getElementById("stress-quiz");
+            let score = 0;
+            form.querySelectorAll("select").forEach(select => {
+                score += parseInt(select.value);
+            });
+
+            const result = document.getElementById("result");
+            result.classList.remove("d-none");
+
+            if (score <= 4) {
+                result.className = "alert alert-success";
+                result.textContent = "Votre niveau de stress est faible. Continuez à prendre soin de vous !";
+            } else if (score <= 6) {
+                result.className = "alert alert-warning";
+                result.textContent = "Votre niveau de stress est modéré. Pensez à vous accorder des pauses !";
+            } else {
+                result.className = "alert alert-danger";
+                result.textContent = "Votre niveau de stress est élevé. Essayez des techniques de relaxation.";
+            }
+        }
+    </script>
+</body>
+</html>

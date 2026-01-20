@@ -1,0 +1,186 @@
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f8f9fa;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+    color: #5a5a5a;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+a:hover {
+    color: #ff6584;
+}
+
+
+.navbar {
+    border-bottom: 1px solid #eaeaea;
+}
+
+.navbar-brand {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5rem;
+    color: #ff6584 ;
+}
+
+.navbar-nav .nav-link {
+    font-size: 1rem;
+    margin: 0 10px;
+    transition: color 0.3s;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #ff6584;
+}
+.btn-custom {
+    background-color: #ff6584;
+    color: white;
+    border-radius: 50px;
+    padding: 10px 20px;
+    font-size: 1rem;
+    transition: all 0.3s ease-in-out;
+}
+
+.btn-custom:hover {
+    background-color: #e05470;
+    color: white;
+}
+.card-custom {
+    border: none;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card-custom:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 6px 10px rgba(0, 0, 0, 0.15);
+}
+
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+    border-bottom: 2px solid #ff6584;
+}
+
+.card-title {
+    font-size: 1.2rem;
+    color: #333;
+}
+
+.card-text {
+    color: #555;
+    font-size: 0.9rem;
+}
+.container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.text-center {
+    text-align: center;
+}
+
+/* Footer */
+footer {
+    background-color: #f1f1f1;
+    color: #333;
+    padding: 10px 0;
+    font-size: 0.9rem;
+}
+
+footer p {
+    margin: 0;
+}
+
+/* Quiz et filtres */
+.form-select {
+    border-radius: 30px;
+    border: 1px solid #eaeaea;
+    padding: 10px;
+    font-size: 1rem;
+    transition: border-color 0.3s ease-in-out;
+}
+
+.form-select:focus {
+    border-color: #ff6584;
+    box-shadow: 0 0 5px rgba(255, 101, 132, 0.3);
+}
+
+.filter-btn {
+    margin: 5px;
+    font-size: 0.9rem;
+    border-radius: 20px;
+    border: 1px solid #ff6584;
+    color: #ff6584;
+    background-color: white;
+    transition: all 0.3s ease-in-out;
+}
+
+.filter-btn:hover {
+    background-color: #ff6584;
+    color: white;
+}
+
+/* Réactif (Responsive) */
+@media (max-width: 768px) {
+    .navbar-nav {
+        text-align: center;
+    }
+
+    .card-custom {
+        margin-bottom: 20px;
+    }
+
+    .btn-custom {
+        font-size: 0.9rem;
+        padding: 8px 15px;
+    }
+}
+.F1 {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;}
+.f1 {
+    background: #fff;
+    padding: 60px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+    width: 50%; 
+    max-width: 600px;}
+h1 {
+    text-align: center;
+    margin-bottom: 30px;}
+input {
+    width: 100%;
+    padding: 15px;
+    margin: 15px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;}
+button {
+    width: 100%;
+    padding: 15px;
+    background-color: #ff6584;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;}
+button:hover {
+    background-color: #c52747;}
